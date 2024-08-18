@@ -1,4 +1,4 @@
 - [Home](Home)
 - [File Patterns](File_Patterns)
-  - [Variables](Variables)
-  - [Bitfields](Bitfields)
+  - [Variables](File_Patterns/Variables)
+  - [Bitfields](File_Patterns/Bitfields)
