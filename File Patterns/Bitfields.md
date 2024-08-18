@@ -16,7 +16,7 @@ example: # Name of the bitfield
 ```
 By the way, bitfields are able span across more than 64 bits and be between two bytes, so you do not need to worry about splitting the bitfield into smaller chunks.
 ## Padding
-Sometimes, you might not care about the bits between two values. For this reason, file patterns allow you to add padding by adding the `pad` keyword before a amount of bits, which will skip the value and continue to the next without adding the value to the final result.
+Sometimes, you might not care about the bits between two values. For this reason, file patterns allow you to add padding by adding the `pad` keyword before an amount of bits, which will skip the value and continue to the next without adding the value to the final result.
 
 ```yml
 example:
