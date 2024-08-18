@@ -11,8 +11,8 @@ Now that you understand, lets talk about defining a variable in the File Pattern
 To define a variable, all you need to do is follow this example.
 ```yml
 name: # The name of the variable
-	size: u8 # The size of the variable.
-	address: 0x00 # The address of the variable.
+   size: u8 # The size of the variable.
+   address: 0x00 # The address of the variable.
 ```
 ## Names
 You can name the variable anything that the YAML format allows as valid name. You can check this by downloading a YAML extension for your favorite editor.
@@ -31,6 +31,6 @@ For consistency reasons, try always using hexadecimals instead of regular decima
 To define an array, place the size of the array in square brackets to the right of the regular size type you want to use:
 ```yml
 example:
-	size: char16[0x0C] # or decimal (e.g. 12)
-	address: 0xF8
+   size: char16[0x0C] # or decimal (e.g. 12)
+   address: 0xF8
 ```
